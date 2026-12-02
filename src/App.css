@@ -1,0 +1,70 @@
+:root {
+  --bg-navy: #0a0b1e;
+  --bg-section: #10122b;
+  --bg-card: #16193b;
+  --accent-indigo: #6366f1;
+  --accent-indigo-hover: #4f46e5;
+  --text-muted-custom: #b0b5d6;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-navy);
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.bg-dark-navy {
+  background-color: var(--bg-navy);
+}
+
+.bg-section-alt {
+  background-color: var(--bg-section);
+}
+
+.bg-card-dark {
+  background-color: var(--bg-card);
+  transition: transform 0.25s ease;
+}
+
+.bg-card-dark:hover {
+  transform: translateY(-5px);
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at top right, rgba(99, 102, 241, 0.18), transparent 55%), var(--bg-navy);
+}
+
+.text-indigo {
+  color: var(--accent-indigo) !important;
+}
+
+.text-light-muted {
+  color: var(--text-muted-custom);
+}
+
+.bg-indigo-subtle {
+  background-color: rgba(99, 102, 241, 0.15);
+}
+
+.btn-indigo {
+  background-color: var(--accent-indigo);
+  border-color: var(--accent-indigo);
+  color: #ffffff;
+}
+
+.btn-indigo:hover {
+  background-color: var(--accent-indigo-hover);
+  border-color: var(--accent-indigo-hover);
+  color: #ffffff;
+}
+
+.icon-box {
+  width: 50px;
+  height: 50px;
+}
+
+.team-img {
+  height: 260px;
+  object-fit: cover;
+}
